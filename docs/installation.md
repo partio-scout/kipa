@@ -76,4 +76,4 @@ Asennuksen vaiheet:
    hakemistoon.
 
 Esimerkki Nginx:än konfikuraatiosta löytyy repositorion juuresta tai
-sitten [Gunicornin dokumentaatiosta](https://docs.gunicorn.org/en/latest/deploy.html).
+sitten [Gunicornin dokumentaatiosta](https://gunicorn.org/deploy/).
